@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ajareeya daengkomen</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* วิดีโอพื้นหลัง */
+#bgVideo{
+position:fixed;
+right:0;
+bottom:0;
+min-width:100%;
+min-height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* overlay ทำให้ตัวหนังสืออ่านง่าย */
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+z-index:-1;
+}
+
+/* ส่วนฟอร์ม */
+.form-section{
+padding-top:120px;
+padding-bottom:50px;
+}
+
+.form-card{
+max-width:450px;
+margin:auto;
+background:rgba(255,255,255,0.95);
+}
+
+/* ปุ่มควบคุมวิดีโอ */
+.video-control{
+position:fixed;
+bottom:20px;
+right:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Video Background -->
+<video autoplay muted loop id="bgVideo">
+<source src="VDO/242945_small.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<!-- Navbar / Banner -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">ajareeya daengkomen</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Register</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Jobs</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Contact</a>
+</li>
+
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- Form สมัครงาน -->
+<section class="form-section">
+
+<div class="card shadow p-4 form-card">
+
+<h3 class="text-center mb-4">แบบฟอร์มสมัครงาน</h3>
+
+<form>
+
+<div class="mb-3">
+<label class="form-label">ชื่อ-นามสกุล</label>
+<input type="text" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">อีเมล</label>
+<input type="email" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">รหัสผ่าน</label>
+<input type="password" class="form-control" required>
+</div>
+
+<div class="mb-3">
+<label class="form-label">เพศ</label><br>
+
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="gender">
+<label class="form-check-label">ชาย</label>
+</div>
+
+<div class="form-check form-check-inline">
+<input class="form-check-input" type="radio" name="gender">
+<label class="form-check-label">หญิง</label>
+</div>
+
+</div>
+
+<div class="mb-3">
+<label class="form-label">ตำแหน่งงานที่ต้องการสมัคร</label>
+<select class="form-select">
+<option selected>เลือกตำแหน่งงาน</option>
+<option>Web Developer</option>
+<option>Graphic Designer</option>
+<option>Data Analyst</option>
+<option>Digital Marketing</option>
+</select>
+</div>
+
+<div class="text-center">
+<button class="btn btn-primary me-2">สมัครงาน</button>
+<button type="reset" class="btn btn-danger">ล้างข้อมูล</button>
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ปุ่มควบคุมวิดีโอ -->
+<div class="video-control">
+
+<button class="btn btn-success me-2" onclick="playVideo()">Play</button>
+
+<button class="btn btn-warning" onclick="pauseVideo()">Pause</button>
+
+</div>
+
+<script>
+
+let video = document.getElementById("bgVideo");
+
+function playVideo(){
+video.play();
+}
+
+function pauseVideo(){
+video.pause();
+}
+
+</script>
+
+</body>
+</html>
+cdn.jsdelivr.net

@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* navbar */
+.navbar{
+    padding:15px;
+}
+
+/* Banner */
+.banner{
+    position:relative;
+    width:100%;
+    height:450px;
+    overflow:hidden;
+
+}
+
+/* Video */
+.banner video{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    min-width:100%;
+    min-height:100%;
+}
+
+/* ปุ่ม */
+.video-btn button{
+    padding:6px 15px;
+    font-weight:bold;
+}
+
+/* ฟอร์ม */
+.card{
+    border-radius:10px;
+    margin-top:40px;
+
+}
+
+/* form */
+.card-header{
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* shadow */
+.shadow{
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
